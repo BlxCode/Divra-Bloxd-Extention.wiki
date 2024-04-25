@@ -8,4 +8,7 @@
 <br>
 <b>Owner</b>    Blxm
 <br>
-<b>Developers</b>    Blxm
+<b>Developers</b>    Blxm<br>
+<b>Browsers</b> Chrome
+<br> <b>License</b>    None (Closed source)
+<br><b>Cost</b> Free
