@@ -1,0 +1,1 @@
+Divra-Bloxd-Extention is closed source.
