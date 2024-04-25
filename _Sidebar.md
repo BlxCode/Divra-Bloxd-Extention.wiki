@@ -2,7 +2,7 @@
 
 
 <figure>
-  <img src="https://github.com/BlxCode/Divra-Bloxd-Extention/assets/148653492/a57201b3-b906-4c33-bd50-7d2a88affc28"  >
+  <img draggable="false" src="https://github.com/BlxCode/Divra-Bloxd-Extention/assets/148653492/a57201b3-b906-4c33-bd50-7d2a88affc28"  >
   <br><figcaption><small>Logo used since April 2024</small></figcaption>
 </figure>
 <br>
